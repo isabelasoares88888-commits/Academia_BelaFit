@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Página exemplo para seminário de HTML">
+    <meta name="keywords" content="HTML, CSS, programação, web">
+    <meta name="author" content="Professor João">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <base href="https://exemplo.com/">
+
+    <title>Seminário Completo de HTML</title>
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="estilo.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+    </style>
+
+    <script>
+        function mensagem() {
+            alert("Bem-vindo ao seminário de HTML!");
+        }
+    </script>
+
+    <noscript>
+        Seu navegador não suport a JavaScript.
+    </noscript>
+</head>
+
+<body onload="mensagem()">
+
+    <header>
+        <h1>Portal de Tecnologia</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Sobre o Curso</h2>
+            <p>Este curso ensina os fundamentos do desenvolvimento web.&nbsp;Aprenda HTML do zero.</p>
+            <img src="https://via.placeholder.com/300" alt="Imagem ilustrativa do curso">
+        </section>
+
+        <article>
+            <h2>Depoimento de Aluno</h2>
+            <blockquote>
+                "Aprender HTML foi o primeiro passo para minha carreira na tecnologia."
+            </blockquote>
+        </article>
+
+        <aside>
+            <h3>Informações Extras</h3>
+            <p>Inscrições abertas até o final do mês.<br>Garanta sua vaga.</p>
+        </aside>
+
+        <section>
+            <h2>Conteúdos do Curso</h2>
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ol>
+
+            <ul>
+                <li>Aulas práticas</li>
+                <li>Projetos reais</li>
+                <li>Certificado</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Formulário de Contato</h2>
+            <form>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Digite seu email">
+
+                <br><br>
+
+                <label for="senha">Senha:</label><br>
+                <input type="password" id="senha" name="senha" placeholder="Digite uma senha">
+
+                <br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem"></textarea>
+
+                <br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portal de Tecnologia. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
